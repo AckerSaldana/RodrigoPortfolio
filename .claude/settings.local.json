@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(if not exist \"c:\\Users\\Alcke\\Documents\\Tec\\RodrigoPeña\" mkdir \"c:\\Users\\Alcke\\Documents\\Tec\\RodrigoPeña\")",
+      "Bash(dir \"c:\\Users\\Alcke\\Documents\\Tec\\RodrigoPeña\")",
+      "Bash(dir:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

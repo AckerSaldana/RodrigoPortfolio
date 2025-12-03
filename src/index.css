@@ -1,0 +1,28 @@
+@import url("https://use.typekit.net/zio4qom.css");
+
+:root {
+  --font-primary: "export", sans-serif;
+  --color-bg: #050505;
+  --color-text: #ffffff;
+  --color-accent: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
